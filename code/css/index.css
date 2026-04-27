@@ -1,0 +1,36 @@
+/* This block styles the white content box on the landing page. */
+.inner-box-landing {
+    /* Creates a semi-transparent white background so the arcade image shows through slightly */
+    background: rgba(255, 255, 255, 0.85);
+    /* Adds generous spacing around the box */
+    padding: 60px 40px;
+    /* Rounds the corners for a softer look */
+    border-radius: 12px;
+    /* Centres all text inside the box */
+    text-align: center;
+    /* Adds a subtle box shadow */
+    box-shadow: 0 0 12px rgba(0,0,0,0.4);
+
+    /* ensures the box never becomes too short or too narrow */
+    min-width: 300px;
+    min-height: 300px;
+
+    display: flex;     /* turns the box into a flex container */
+    flex-direction: column; /* stacks elements vertically */
+    justify-content: center; /* vertically centre elements */
+    align-items: center; /* horizontally centre elements */
+    gap: 20px; /* spacing between elements */
+}
+
+/* Styles the main heading */
+.inner-box-landing h1 {
+    font-size: 32px; /* Makes the heading larger and more prominent */
+    margin: 0; /* Removes default browser spacing above/below the heading */
+}
+
+/* Styles the "Click here to play" button */
+.inner-box-landing .play-button {
+    font-size: 18px; /* Makes the button text larger and more readable */
+    padding: 14px 28px; /* Increases the clickable area for better usability */
+    border-radius: 8px; /*Gives the button rounded corners to match the box styling */
+}
